@@ -1,0 +1,27 @@
+# Keystore and signing (never commit)
+keystore.properties
+*.jks
+*.keystore
+
+# Local machine config / secrets
+local.properties
+google-services.json
+app/google-services.json
+
+# Gradle / build outputs
+.gradle/
+build/
+app/build/
+.cxx/
+
+# Android Studio / IDE
+*.iml
+.idea/
+captures/
+PLAY_STORE.md
+
+# Logs
+*.log
+
+# macOS
+.DS_Store

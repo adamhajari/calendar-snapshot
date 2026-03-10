@@ -1,0 +1,1 @@
+I want to create an Android App that allows the user to take a photo of their wall calendar. The app will process the image to find events that it will then add to Google Calendar. Assume the developer has zero experience building Android Apps so include very basic set up instructions in the README (or possibly a separate README for setting up my Android development environmant)
