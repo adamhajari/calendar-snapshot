@@ -75,7 +75,7 @@ You must also download your own `google-services.json` from your Google project 
 
 ---
 
-## Getting a Gemini API key
+## Getting a Gemini API key 
 
 1. Go to [Google AI Studio](https://makersuite.google.com/) (or search for “Google AI Studio Gemini API”).
 2. Sign in with your Google account.
